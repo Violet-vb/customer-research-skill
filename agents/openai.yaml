@@ -1,0 +1,4 @@
+interface:
+  display_name: "客户研究与销售突破"
+  short_description: "围绕客户经营事实、协作链条与销售切入点生成双视角研究报告"
+  default_prompt: "Use $customer-research to research this company, produce both the sales and strategy reports, compare them, and identify the best breakthrough entry points."
